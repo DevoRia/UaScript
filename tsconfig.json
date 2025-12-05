@@ -4,10 +4,14 @@
     "module": "commonjs",
     "declaration": true,
     "outDir": "./lib",
-    "strict": true
+    "strict": true,
+    "types": ["node"],
+    "moduleResolution": "node",
+    "esModuleInterop": true,
+    "skipLibCheck": true
   },
   "include": [
-    "src",
+    "src"
   ],
   "exclude": ["node_modules", "**/__tests__/*"]
 }
